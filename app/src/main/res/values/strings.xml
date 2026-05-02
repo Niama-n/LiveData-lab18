@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">LiveData-lab18</string>
+    <string name="btn_increment">INCREMENT</string>
+    <string name="btn_decrement">DECREMENT</string>
+    <string name="btn_reset">RESET</string>
+</resources>
